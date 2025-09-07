@@ -1,0 +1,22 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# SQLite database file
+trackdb.sqlite
+
+# CSV or other dataset files
+*.csv
+
+# Virtual environment
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
