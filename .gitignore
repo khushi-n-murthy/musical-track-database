@@ -7,9 +7,6 @@ __pycache__/
 # SQLite database file
 trackdb.sqlite
 
-# CSV or other dataset files
-*.csv
-
 # Virtual environment
 .env/
 .venv/
